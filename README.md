@@ -45,9 +45,3 @@ python3.12 -m venv .venv
 
 ![Страница до загрузки фото](docs/01-start.png)
 ![Результат на примере фотографии кошки](docs/02-result.png)
-
-Фото Chelsea: Stefan van der Walt, CC0, [scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.cat).
-
-## Тесты
-
-Запустите `python -m unittest discover -s tests -v` в установленном окружении. Для проверки с настоящими моделями задайте переменную `PHOTO_RUN_MODEL_TEST=1`.
