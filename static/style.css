@@ -1,0 +1,10 @@
+body { margin: 0; background: white; color: #222; font: 16px/1.5 Arial, sans-serif; }
+main { max-width: 500px; margin: 44px auto; padding: 0 20px; }
+h1 { margin: 0; font-size: 24px; }
+p { margin: 8px 0 14px; }
+hr { border: 0; border-top: 1px solid #ccc; margin: 18px 0; }
+label { display: block; margin-bottom: 8px; }
+input { max-width: 100%; }
+#preview { display: block; max-width: 100%; max-height: 340px; margin: 18px 0 10px; }
+#result { font-weight: bold; }
+[hidden] { display: none !important; }

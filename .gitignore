@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+models-cache/
+*.bin
+*.safetensors
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Хафизов Камиль</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+  <main>
+    <h1>Хафизов Камиль</h1>
+    <p>ИИНм-1-26</p>
+    <hr>
+    <form id="form" action="{{ url_for('analyze') }}" method="post" enctype="multipart/form-data">
+      <label for="photo">Загрузить фото</label>
+      <input id="photo" name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+    </form>
+    <img id="preview" alt="Загруженное фото" hidden>
+    <p id="result" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
